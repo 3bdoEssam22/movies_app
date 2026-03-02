@@ -1,0 +1,4 @@
+class AppConstants {
+  static const String moviesApiKey =
+      'Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI2YWNlOWVhYjJhMGM5OWQzY2M5NmU1YzdhN2Y4OTM3MSIsIm5iZiI6MTc3MDM3MDIyNy4zMjcwMDAxLCJzdWIiOiI2OTg1YjRiM2QwZmZhOWQzN2M2OTE0MjEiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.WGOgrpj0p0xvNz7di3ci_ASPqx721lhrQg39zPGf2jc';
+}
